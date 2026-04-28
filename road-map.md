@@ -3,41 +3,40 @@
 ## 🧭 Project Roadmap
 
 ### PHASE 1: Environment Setup
-- Set up project folder structure
-- Create virtual environment
-- Install required libraries
-- Initialize Git repository
-
+- Set up project folder structure ✔️
+- Create virtual environment✔️
+- Install required libraries ✔️
+- Initialize Git repository ✔️
 ---
 
 ### PHASE 2: Data Understanding & Cleaning
-- Load dataset (Kaggle fraud dataset)
-- Inspect structure (columns, types)
-- Handle missing values
-- Fix data types
-- Remove duplicates
+- Load dataset (Kaggle fraud dataset) ✔️
+- Inspect structure (columns, types) ✔️
+- Handle missing values ✔️
+- Fix data types ✔️
+- Remove duplicates ✔️
 
 ---
 
 ### PHASE 3: Exploratory Data Analysis (EDA)
-- Understand fraud vs non-fraud distribution
-- Visualize key features
-- Identify patterns/anomalies
-- Detect class imbalance
+- Understand fraud vs non-fraud distribution ✔️
+- Visualize key features ✔️
+- Identify patterns/anomalies ✔️
+- Detect class imbalance ✔️
 
 ---
 
 ### PHASE 4: Feature Engineering
-- Create meaningful features
-- Normalize/scale data
-- Encode categorical variables (if any)
+- Create meaningful features ✔️
+- Normalize/scale data ✔️
+- Encode categorical variables (if any) ✔️
 
 ---
 
 ### PHASE 5: Model Building
-- Train baseline model (Logistic Regression)
-- Try advanced models (Random Forest)
-- Handle class imbalance
+- Train baseline model (Logistic Regression) ✔️
+- Try advanced models (Random Forest) ✔️
+- Handle class imbalance ✔️
 
 ---
 

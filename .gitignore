@@ -1,0 +1,17 @@
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Data (Don't upload large datasets)
+data/
+
+# Environment variables / Secrets
+.env
+
+# VS Code settings
+.vscode/
