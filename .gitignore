@@ -15,3 +15,8 @@ data/
 
 # VS Code settings
 .vscode/
+
+# Workspace & Project Metadata
+Project1.code-workspace
+requirements.txt
+road-map.md
